@@ -9,13 +9,11 @@ export const weaponDefinitionSchema = z.object({
   stats: z.object({
     damage: z.number().positive(),
     attacksPerSecond: z.number().positive(),
-    durabilityPerUse: z.number().min(0),
     params: z.record(z.string(), z.number()),
   }),
   ability: z.object({
     id: z.string().min(1),
     cooldownSeconds: z.number().min(0),
-    durabilityPerUse: z.number().min(0),
     params: z.record(z.string(), z.number()),
   }),
 });

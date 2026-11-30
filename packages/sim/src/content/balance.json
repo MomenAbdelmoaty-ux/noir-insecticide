@@ -1,7 +1,7 @@
 {
   "shift": { "cooldownSeconds": 0.4 },
   "health": {
-    "maxHealth": 8,
+    "maxHealth": 7,
     "immunitySeconds": 1,
     "repositionDistance": 6,
     "freezeRampSeconds": 0.25,
